@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleName</key><string>最后一班列车</string>
+<key>CFBundleDisplayName</key><string>最后一班列车</string>
+<key>CFBundleIdentifier</key><string>com.babibo8.lasttrain</string>
+<key>CFBundleExecutable</key><string>LastTrain</string>
+<key>CFBundleVersion</key><string>1</string>
+<key>CFBundleShortVersionString</key><string>0.1</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>CFBundleIconFile</key><string>Train.icns</string>
+<key>NSPrincipalClass</key><string>NSApplication</string>
+</dict></plist>
